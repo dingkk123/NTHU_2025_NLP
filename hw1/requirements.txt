@@ -1,0 +1,7 @@
+gensim==4.3.3
+panda==2.2.2
+numpy==3.9.1
+scikit-learn==1.6.1
+matplotlib==3.10.0
+tqdm==4.67.1
+nltk==3.9.1
