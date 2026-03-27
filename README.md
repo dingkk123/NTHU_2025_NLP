@@ -1,6 +1,6 @@
 # NTHU 2025 NLP
 
-Course assignments and implementations for the **Natural Language Processing** course at NTHU.
+Course assignments and projects for the **Natural Language Processing** course at NTHU.
 
 ## Contents
 
@@ -8,6 +8,7 @@ Course assignments and implementations for the **Natural Language Processing** c
 - `hw2` - Arithmetic Reasoning with Sequence Generation
 - `hw3` - Multi-output Learning with BERT
 - `hw4` - Retrieval-Augmented Generation (RAG)
+- `final` - LLM Preference Prediction / NLP Term Project
 
 ## Topics Covered
 
@@ -20,6 +21,8 @@ Course assignments and implementations for the **Natural Language Processing** c
 - Multi-task / Multi-output Learning
 - Retrieval-Augmented Generation
 - LangChain
+- LLM Preference Modeling
+- Probability Prediction
 - Model Evaluation
 
 ## Tech Stack
@@ -30,6 +33,16 @@ Course assignments and implementations for the **Natural Language Processing** c
 - Hugging Face Transformers
 - LangChain
 
+## Final Project
+
+The final project focuses on **human preference prediction for large language model responses** based on the **LMSYS - Chatbot Arena Human Preference Predictions** task.  
+Given a prompt and two anonymous model responses, the goal is to predict the probability distribution over:
+- response A is preferred
+- response B is preferred
+- tie
+
+The project emphasizes NLP modeling for preference prediction and evaluates performance using **log loss**.
+
 ## Description
 
-This repository contains hands-on NLP coursework covering word representation learning, sequence modeling, multi-output learning, and retrieval-augmented generation.
+This repository contains hands-on NLP coursework covering word representation learning, sequence modeling, multi-output learning, retrieval-augmented generation, and LLM response preference prediction.
