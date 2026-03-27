@@ -1,4 +1,4 @@
-# NTHU 2025 NLP
+# NTHU NLP
 
 Course assignments and projects for the **Natural Language Processing** course at NTHU.
 
