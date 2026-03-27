@@ -1,4 +1,4 @@
-# NTHU NLP
+# NTHU Natural Language Processing
 
 Course assignments and projects for the **Natural Language Processing** course at NTHU.
 
